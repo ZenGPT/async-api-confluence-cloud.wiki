@@ -8,3 +8,10 @@ It is using the official Atlassian Connect framework - https://developer.atlassi
 
 It does not store use's data.
 
+# How does it work with the Atlassian Connect Framework
+
+https://zenuml.com/sequence-diagram/share/66673012-ade0-4138-a872-cbb2e78cda42:luFzAysaBVZWIEvtY8x7rIbeYPpwgSTC?v=e94f3d67e9002d70c1fdf57469196100
+
+![Sequence Diagram](https://zenuml.com/diagrams/125/og-image.jpg)
+
+
